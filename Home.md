@@ -33,9 +33,11 @@ _Steruj paletką na boki dotykając ekran z lewej lub prawej strony. Zbij wszyst
 
 #### Poziom trudności
 
-Na podstawie wieku użytkownika gra ustala poziom trudności zmieniając liczbę bloczków na planszy. Bloczki zaczynają pojawiać się od góry, schodząc coraz niżej. Minimalna liczba bloczków to 5 dla wieku 5 lat i niżej, rośnie ona o 1 z każdym kolejnym rokiem osiągając maksimum 20 bloczków dla 20 lat i więcej. Wraz ze wzrostem liczby bloczków rośnie prędkość piłki tak, aby sumaryczny czas potrzebny do zbicia wszystkich był taki sam na różnych poziomach trudności.
+Na podstawie wieku użytkownika gra ustala poziom trudności zmieniając liczbę bloczków na planszy. Bloczki zaczynają pojawiać się od góry, schodząc coraz niżej. Minimalna liczba bloczków to 10 dla wieku 5 lat i niżej, rośnie ona o 2 z każdym kolejnym rokiem osiągając maksimum 42 bloczków dla 21 lat i więcej. Wraz ze wzrostem liczby bloczków rośnie prędkość piłki tak, aby sumaryczny czas potrzebny do zbicia wszystkich był taki sam na różnych poziomach trudności.
 
-n = min(20, max(5, wiek))
+Liczba bloczków = max(min(42, 2*age), 10);
+
+Prędkość piłki  = max(min(5.25, age/4), 1.25) +2;
 
 ## Quiz
 
